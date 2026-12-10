@@ -4,7 +4,7 @@ I love figuring out what new technology makes possible, then building something 
 
 ## Main Quest 🩺
 
-**[Sandy Health](https://www.sandyhealth.com/)** · Head of Product
+**[Sandy Health](https://www.sandyhealth.com/)** · Chief Product Officer
 
 Sandy leverages AI and automation to verify patient benefits, turns visits into clinical notes, and helps practices actually get paid for the care they deliver.
 
