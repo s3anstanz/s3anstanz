@@ -6,7 +6,7 @@ I love figuring out what new technology makes possible, then building something 
 
 **[Sandy Health](https://www.sandyhealth.com/)** · Chief Product Officer
 
-At Sandy, we use AI to help healthcare practices verify patient benefits, turn visits into clinical notes, and get paid for the care they deliver.
+Sandy Health turns visit notes into claim-ready charges for billing and RCM groups. It's AI coding with a citation for every code, built to work alongside the billing software you already use.
 
 ## Side Quests 🛠️
 
