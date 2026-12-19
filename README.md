@@ -1,30 +1,37 @@
 # Hi, I'm Sean. 👋
 
-I love figuring out what new technology makes possible, then building something real enough to test the idea. Right now that mostly means AI: products, agents, skills, and lots of prototypes. 📚
+I love figuring out what new technology makes possible, then building something real enough to test the idea. Lately, that's meant building AI products, experimenting with agents, and turning what I learn into hands-on lessons. 📚
 
 ## Main Quest 🩺
 
 **[Sandy Health](https://www.sandyhealth.com/)** · Chief Product Officer
 
-Sandy leverages AI and automation to verify patient benefits, turns visits into clinical notes, and helps practices actually get paid for the care they deliver.
+At Sandy, we use AI to help healthcare practices verify patient benefits, turn visits into clinical notes, and get paid for the care they deliver.
 
 ## Side Quests 🛠️
 
-- **[GeoThread](https://www.geothread.ai/)**: An inspection workflow platform that carries each report from field capture through AI validation, PE approval, and delivery in one thread.
+### Products
 
-- **[Scaling Agents](https://github.com/s3anstanz/Scaling-Agents)**: 20 lessons from one agent to a hundred in Claude Code. You port a Python library to TypeScript and find out when more agents cost more than they save.
+- **[GeoThread](https://www.geothread.ai/)** keeps each inspection report in one thread, from field notes and AI checks through engineer approval and delivery.
+- **[Bloom](https://github.com/s3anstanz/Bloom)** lets you convert, shrink, or share a file on your Mac. Drag it, tap a key, and drop it on a petal.
 
-- **[Hands-On AI PM](https://github.com/s3anstanz/Hands-On-AI-PM)**: Learn how LLMs work by running one in your terminal. Watch a model build a sentence token by token, turn the temperature up, and price a feature at scale.
+### Tools for building with AI
 
-- **[Bloom](https://github.com/s3anstanz/Bloom)**: Convert, shrink, or share a file on your Mac without opening anything. Drag it, tap a key, and drop it on a petal.
+- **[ProdMate](https://github.com/s3anstanz/ProdMate)** checks whether an app you built with a coding agent is ready to ship and helps you fix what's missing.
+- **[UXMate](https://github.com/s3anstanz/UXMate)** walks through your app one task at a time, captures each step, and shows you where people might get stuck.
+- **[Copy Reviewer](https://github.com/s3anstanz/Copy-Reviewer-Agent)** catches factual drift, awkward AI phrasing, and grammar mistakes in your docs while keeping your voice intact.
 
-- **AI Learning Labs** *(Coming Soon)*: I learn by building, so when I wanted to understand LLMs from the foundations up, I found so many good ways to learn that choosing felt harder than building my own. So I did. Other people found it useful too.
+### Learn by building
+
+- **[Hands-On AI PM](https://github.com/s3anstanz/Hands-On-AI-PM)** — Run a language model in your terminal. Watch it build a sentence token by token, play with temperature, and work out what a feature would cost at scale.
+- **[Scaling Agents](https://github.com/s3anstanz/Scaling-Agents)** — Port a Python library to TypeScript in 20 Claude Code lessons. Start with one agent, work up to designing a team of 100, and find out when more agents cost more than they save.
+- **AI Learning Labs** *(coming soon)* — When I wanted to learn how LLMs work from the ground up, choosing between all the courses felt harder than building my own. So I did. Other people found it useful too.
 
 ## How I work 🧪
 
-I'm always building, for work and for myself: prototypes, standalone products, websites, small tools that make my own day easier. It's how I learn what works, what doesn't, and what's actually worth building for users and the business. The ones that prove out stop being prototypes and ship.
+I usually start with a question I can answer with a prototype. Can a coding agent spot a confusing signup flow? How much faster does a team of agents finish the same job, and what did it cost?
 
-Claude (Chat, Cowork, Code, and Design), ChatGPT (Chat, Work, and Codex), and Cursor/Grok get an idea into working form fast. Lately that's meant agents, skills, automations, MCP integrations, and better ways to design prompts and context.
+I use Claude, ChatGPT, Cursor, and Grok to try out ideas quickly. Lately I've been experimenting with agent skills, automations, and MCP integrations, especially how much context an agent needs to do a job well.
 
 I also founded Westfall Labs to advise early-stage founders and invest in startups. 🤝
 
