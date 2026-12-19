@@ -12,7 +12,7 @@ Sandy Health turns visit notes into claim-ready charges for billing and RCM grou
 
 ### Products
 
-- **[GeoThread](https://www.geothread.ai/)** keeps each inspection report in one thread, from field notes and AI checks through engineer approval and delivery.
+- **[GeoThread](https://www.geothread.ai/)** helps engineering firms manage inspections from field capture to final report. AI validates the findings, engineers review and approve the work, and everything stays connected in one thread.
 - **[Bloom](https://github.com/s3anstanz/Bloom)** lets you convert, shrink, or share a file on your Mac. Drag it, tap a key, and drop it on a petal.
 
 ### Tools for building with AI
