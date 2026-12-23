@@ -19,7 +19,6 @@ Sandy Health turns visit notes into claim-ready charges for billing and RCM grou
 
 - **[ProdMate](https://github.com/s3anstanz/ProdMate)** checks whether an app you built with a coding agent is ready to ship and helps you fix what's missing.
 - **[UXMate](https://github.com/s3anstanz/UXMate)** deploys teams of AI agents to audit your app, map user journeys, simulate real-world usage, reproduce bugs, recommend improvements, and verify fixes.
-- **[Copy Reviewer](https://github.com/s3anstanz/Copy-Reviewer-Agent)** catches factual drift, awkward AI phrasing, and grammar mistakes in your docs while keeping your voice intact.
 
 ### Learn by building
 
